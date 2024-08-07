@@ -11,6 +11,12 @@ practices and principles to ensure  scalability , availability , and Reliability
 Dev Team : Build the system 
 SRE Team: Manages the system
 
+How SRE is different from other profiles like DevOps 
+What is Toil : mundane , repetitive and low value Tasks which can be automated by using tools
+Service Levels: SLO [obj], SLI [track objective]
+On-call with SRE 
+
+
 ### Primary Responsibilities:
 - **Availability:** Ensuring that services are available and functioning correctly.
 - **Latency:** Reducing the time it takes for a system to respond.
@@ -21,8 +27,6 @@ SRE Team: Manages the system
 - **Emergency Response:** Responding to incidents and outages to restore service quickly.
 
 ## Key Concepts
-![image](https://github.com/user-attachments/assets/5b31aa83-fb6f-4677-a4ed-07664d7c04c0)
-
 
 ### Service Level Indicator (SLI):
 A metric that measures the performance of a service. Examples include latency, error rate, throughput, and availability.
