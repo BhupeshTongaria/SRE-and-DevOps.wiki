@@ -1,5 +1,4 @@
-# Create a markdown file with the SRE overview and key concepts
-sre_content = """
+
 # SRE Overview and Key Concepts
 
 ## Site Reliability Engineering (SRE)
