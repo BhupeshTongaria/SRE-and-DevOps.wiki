@@ -3,7 +3,9 @@
 
 ## Site Reliability Engineering (SRE)
 
-**Site Reliability Engineering (SRE)** is a discipline that incorporates aspects of software engineering and applies them to infrastructure and operations problems. The main goals are to create scalable and highly reliable software systems.
+**Site Reliability Engineering (SRE)** 
+SRE Engineers design continuous  Monitoring infrastructure for systems/ website/applications and respond to incidents and improve systems to prevent future issues. They Automate these processes for efficiency . The main goals are to create scalable and highly reliable software systems.
+
 
 ### Primary Responsibilities:
 - **Availability:** Ensuring that services are available and functioning correctly.
@@ -56,12 +58,3 @@ The amount of acceptable downtime or errors for a service, calculated as 1 minus
 - **Google Cloud Platform (GCP)**
 - **Microsoft Azure**
 """
-
-# Define the file path
-file_path = '/mnt/data/SRE_Overview.md'
-
-# Write the content to the markdown file
-with open(file_path, 'w') as file:
-    file.write(sre_content)
-
-file_path
