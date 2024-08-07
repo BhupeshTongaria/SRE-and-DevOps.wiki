@@ -6,6 +6,9 @@
 **Site Reliability Engineering (SRE)** 
 Engineers design continuous  Monitoring infrastructure for systems/ website/applications and respond to incidents and improve systems to prevent future issues. They Automate these processes for efficiency . The main goals are to create scalable and highly reliable software systems.
 
+practices and principles to ensure  scalability , availability , and Reliability of large complex infra .
+
+
 
 ### Primary Responsibilities:
 - **Availability:** Ensuring that services are available and functioning correctly.
