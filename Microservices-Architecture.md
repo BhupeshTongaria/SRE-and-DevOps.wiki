@@ -43,13 +43,8 @@ Here's an index formatted for your notes on Microservices Architecture, based on
    - [Distributed Tracing](#distributed-tracing)
 13. [Conclusion](#conclusion)
 
----
-
-You can copy and paste this index into your Git Wiki. Each section corresponds to the topics you've outlined, providing easy navigation for your exam preparation!
 
 ---
-
-Feel free to copy and paste this index directly into your Git Wiki!
 ## Overview
 Microservices architecture is a design approach where applications are structured as a collection of loosely coupled services. Each service is independent, focusing on a specific business capability, which allows for better scalability, maintainability, and flexibility compared to monolithic architectures.
 
