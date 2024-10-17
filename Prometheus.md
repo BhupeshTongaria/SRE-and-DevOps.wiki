@@ -8,7 +8,7 @@ It’s used to track performance, uptime, and other key metrics, providing insig
 **Where:**  
 Prometheus is commonly used in cloud-native environments, especially with Kubernetes, for monitoring applications, servers, databases, and networks. It's popular in SRE, DevOps, and infrastructure monitoring.
 
-##why can't i just use a CMD terminal to get all those information?
+## Why can't i just use a CMD terminal to get all those information?
 
 While you can use a command-line terminal to gather system information, Prometheus provides several advantages over manual or script-based methods:
 
