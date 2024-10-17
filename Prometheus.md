@@ -1,4 +1,4 @@
-##What, Why, where ?
+## What, Why, where ?
 **What:**  
 Prometheus is an open-source monitoring and alerting tool designed to collect and store metrics from applications and infrastructure.
 
