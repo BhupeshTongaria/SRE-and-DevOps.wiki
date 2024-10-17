@@ -1,6 +1,8 @@
 ## What, Why, where ?
 **What:**  
 Prometheus is an open-source monitoring and alerting tool designed to collect and store metrics from applications and infrastructure.
+time-series metrics
+pull based 
 
 **Why:**  
 It’s used to track performance, uptime, and other key metrics, providing insights for system reliability and alerting on issues before they escalate.
@@ -20,3 +22,36 @@ While you can use a command-line terminal to gather system information, Promethe
 6. **Multi-source Integration:** It can scrape data from various sources (apps, databases, networks) in a uniform format.
 
 Using a terminal provides real-time data, but lacks the automation, historical tracking, alerting, and scalability features essential for managing complex systems.
+
+
+# Course Pluralsight : Getting Started with Prometheus
+Topic : 
+1. Understanding how it works
+2. Running and configuring 
+3. Querying Metrics with PromQL
+
+## Understanding how it works  [https://medium.com/@tech_18484/understand-prometheus-architecture-1ab83afd53b8]
+
+![image](https://github.com/user-attachments/assets/680dc733-f78a-41ef-bafe-7916699d58e2)
+![image](https://github.com/user-attachments/assets/ec920a5f-792f-42de-85c8-782d31c3bc1d)
+Keywords: Node exporter , HTTP Server  ,Time Series DataBase(TSDB)
+
+
+Prometheus architecture:
+1. Prometheus Server:
+1.1 Data retrieval worker 
+1.2 Time Series DataBase(TSDB) This database is just where we store all the metrics
+1.3 HTTP Server : HTTP server is just there to allow us to retrieve the data stored in the database.
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/88b0c58b-4e39-4a77-bdc9-42f6a93b9942)
+It can fetch data from 
+- Websites on window
+- Batch process on linux
+- Windows server
+- Linux servers
