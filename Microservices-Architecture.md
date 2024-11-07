@@ -48,6 +48,9 @@ Microservices architecture is a design approach where applications are structure
 
 ![image](https://github.com/user-attachments/assets/8ebf7a8e-1d12-4894-b3a1-6f0c8ad7a9f6)
 
+Example of a Microservice[[Link to github project](https://github.com/dotnet/eShop)]: 
+![image](https://github.com/user-attachments/assets/96251606-f993-4bea-b7f4-8ddb7ec2eb2d)
+ 
 ---
 
 ## 1. Architect Microservices
@@ -139,7 +142,7 @@ COPY . .
 RUN npm install
 CMD ["node", "server.js"]
 ```
-
+![image](https://github.com/user-attachments/assets/7ae0426b-ad17-4000-94ba-b3de3a9a758b){:height="20px" width="30px"}
 ---
 
 ## 6. Designing Resilient Distributed Microservices Systems
