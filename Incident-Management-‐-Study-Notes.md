@@ -146,6 +146,36 @@ Example: Running a mock incident:
 ```
 
 ---
+Here’s the list of incident types organized by severity in a table format:
+
+| **Severity**         | **Incident Type**                                          | **Description**                                                                 |
+|----------------------|------------------------------------------------------------|---------------------------------------------------------------------------------|
+| **High-Severity**     | Data Breach                                                | Unauthorized access or theft of sensitive data.                                 |
+|                      | System Outage                                              | Critical systems or services are unavailable, impacting business operations.    |
+|                      | Security Incident                                          | Malware or ransomware infection affecting network or data integrity.            |
+|                      | Network Failure                                            | Loss of network connectivity affecting multiple users or regions.               |
+|                      | Cloud Service Failure                                      | Major issues in cloud platforms affecting operations (e.g., AWS, Azure).        |
+|                      | Critical Hardware Failure                                  | Failure of key infrastructure (e.g., database servers, storage systems).        |
+|                      | Disaster Recovery Activation                               | Initiating disaster recovery due to a catastrophic event (e.g., fire, flood).   |
+| **Medium-Severity**   | Server Performance Degradation                             | Servers experiencing performance issues, causing delays but not outages.        |
+|                      | Application Errors                                         | Significant bugs affecting large user groups.                                   |
+|                      | Access Control Issues                                      | Users experiencing login issues or unauthorized access attempts.               |
+|                      | Partial Service Outage                                     | Non-critical services are down, but business functions remain intact.           |
+|                      | Security Vulnerability                                      | Discovered security flaw that could be exploited if not addressed.              |
+|                      | Data Corruption                                            | Non-critical data corruption that could impact workflows but is recoverable.   |
+| **Low-Severity**      | Hardware Replacement                                       | Replacing user hardware (e.g., docking station, keyboard, monitor).             |
+|                      | Software Bugs                                              | Minor bugs affecting a small user group.                                        |
+|                      | User Access Issues                                         | Password resets or minor account lockouts.                                      |
+|                      | Network Slowness                                           | Mild network performance issues that don't affect critical business systems.    |
+|                      | Configuration Errors                                       | Misconfigurations in non-critical systems (e.g., user preferences).             |
+|                      | System Updates                                             | Routine patches or updates causing minor disruptions.                           |
+|                      | User Training Requests                                     | Requests for basic training or system usage assistance.                         |
+| **Administrative/Operational** | Routine Maintenance                                 | Scheduled system upgrades or downtime for patching.                             |
+|                      | Backup Failures                                            | Backup system issues with minimal data impact.                                  |
+|                      | Compliance Audits                                          | Routine checks for regulatory compliance.                                       |
+|                      | Account Management                                         | Requests related to new accounts, role changes, or permission updates.          |
+|                      | Internal Process Changes                                   | Updates to internal documentation or procedures.                                |
+
 
 ## Keywords : 
 Unhashed password is a plain-text password stored without cryptographic protection. It’s highly insecure because it can be directly read and misused if accessed. Passwords should always be stored as securely hashed values (e.g., using bcrypt or Argon2)
