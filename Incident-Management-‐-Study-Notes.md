@@ -1,6 +1,10 @@
 ### Incident Management - Study Notes
 
 ---
+## Run book :
+ A written procedure for the identification, containment, remediation, and recovery from a security incident
+## Breach notification plan:
+A breach notification plan is a set of procedures that outlines how an organization will notify stakeholders, including affected individuals, regulatory authorities, and other relevant parties, in the event of a data breach. It ensures compliance with legal and regulatory requirements and helps mitigate the impact of the breach.
 
 ## 1. **Recovery Facilitation**
 Recovery is about bringing systems back to normal after an incident.
@@ -142,6 +146,9 @@ Example: Running a mock incident:
 ```
 
 ---
+
+## Keywords : 
+Unhashed password is a plain-text password stored without cryptographic protection. It’s highly insecure because it can be directly read and misused if accessed. Passwords should always be stored as securely hashed values (e.g., using bcrypt or Argon2)
 
 **References:**
 - [Incident Management Framework](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf)
