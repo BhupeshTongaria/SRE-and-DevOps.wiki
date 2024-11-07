@@ -1,9 +1,5 @@
 # Microservices Architecture Skill Assessment Notes
-Index
-Here's the index formatted in a Git Wiki style, allowing for easy navigation to each section of your Microservices Architecture Skill Assessment notes:
 
-# Index
-Here's an index formatted for your notes on Microservices Architecture, based on the provided content. This index is designed for easy navigation within a Git Wiki:
 
 # Index
 
@@ -45,8 +41,12 @@ Here's an index formatted for your notes on Microservices Architecture, based on
 
 
 ---
-## Overview
+## Overview [[video link ](https://www.youtube.com/watch?v=lL_j7ilk7rc)]
 Microservices architecture is a design approach where applications are structured as a collection of loosely coupled services. Each service is independent, focusing on a specific business capability, which allows for better scalability, maintainability, and flexibility compared to monolithic architectures.
+![image](https://github.com/user-attachments/assets/236c86e6-c8d4-4c79-9be5-e98ce32d0373)
+![image](https://github.com/user-attachments/assets/d63faed3-0feb-492b-96d8-6e31fe934273)
+
+![image](https://github.com/user-attachments/assets/8ebf7a8e-1d12-4894-b3a1-6f0c8ad7a9f6)
 
 ---
 
