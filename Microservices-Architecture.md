@@ -233,6 +233,22 @@ app.get('/users', (req, res) => {
 ```
 
 ---
+Here's a comparison of **synchronous** and **asynchronous** microservices architecture in table form:
+
+| **Aspect**            | **Synchronous Architecture**                                   | **Asynchronous Architecture**                                |
+|-----------------------|-----------------------------------------------------------------|--------------------------------------------------------------|
+| **Communication**      | Request/Response                                               | Event-based or message queue                                  |
+| **Blocking**           | Caller waits for a response                                    | Caller does not wait for a response                           |
+| **Coupling**           | Tight coupling between services                                | Loose coupling between services                               |
+| **Latency**            | Dependent on the called service's speed                        | No immediate latency due to independent processing            |
+| **Reliability**        | Failures in one service may cause blocking or failure of the entire system | Services are more resilient as failures are isolated and messages can be retried |
+| **Scalability**        | Limited scalability due to blocking behavior                   | High scalability as services can process requests without waiting |
+| **Consistency**        | Strong consistency (immediate responses)                       | Eventual consistency (responses may be delayed)               |
+| **Complexity**         | Simpler to implement and understand                             | More complex due to decoupling and handling of message queues or events |
+| **Performance**        | Can cause bottlenecks if services are slow or overloaded       | Better performance as services can handle tasks concurrently without waiting |
+| **Use Cases**          | Real-time operations, user authentication, payment processing | Long-running processes, background tasks, event-driven systems |
+
+This table summarizes the key differences between synchronous and asynchronous communication patterns in microservices architecture.
 
 ## Conclusion
 
