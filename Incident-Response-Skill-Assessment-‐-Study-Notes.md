@@ -1,4 +1,10 @@
 ---
+| **Term**                         | **Correct Terminology**              | **Explanation**                                                                 |
+|----------------------------------|--------------------------------------|---------------------------------------------------------------------------------|
+| **Horizontal escalation attack** | Horizontal Privilege Escalation  | Gaining the same level of privileges as another user without increasing privilege. |
+| **Brute-force privilege attack** | Brute-force Attack               | A method to crack passwords or access credentials, potentially leading to privilege escalation. |
+| **Privilege escalation attack**  | Privilege Escalation Attack      | The general attack where an attacker gains higher privileges (either vertically or horizontally). |
+| **Vertical escalation attack**   | Vertical Privilege Escalation    | Escalating from a lower privilege (e.g., user) to a higher privilege (e.g., admin). |
 
 ## 1. **Use Threat Intelligence for Situational Awareness**
    - **Objective**: Utilize external threat intelligence to assess the scope and severity of an incident.
