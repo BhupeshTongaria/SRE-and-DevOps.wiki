@@ -30,6 +30,4 @@ ansible localhost -m timezone -a "name=Asia/Kolkata" --become
 ![image](https://github.com/user-attachments/assets/820481ac-c926-4149-8f43-96f083dc63ed)
 ![image](https://github.com/user-attachments/assets/7e237d90-3650-40ef-9e20-b72c5fafd383)
 
-
-Creating docker using podman:
-[user@SLB-5CG4361G2H ~]$ podman run -d --name node1 ubuntu
+2. 
