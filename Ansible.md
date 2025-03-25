@@ -25,3 +25,8 @@ Check flag :
 ansible -m copy -a "dest=hello content=woest" localhost --check
 ![image](https://github.com/user-attachments/assets/7af1c69a-ded0-4831-a627-47706df003a0)
 
+timedatectl show --property=Timezone --value
+ansible localhost -m timezone -a "name=Asia/Kolkata" --become
+![image](https://github.com/user-attachments/assets/820481ac-c926-4149-8f43-96f083dc63ed)
+![image](https://github.com/user-attachments/assets/7e237d90-3650-40ef-9e20-b72c5fafd383)
+
