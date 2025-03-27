@@ -26,5 +26,5 @@
 - **List all sessions**: `tmux ls`
 - **Kill a session**: `tmux kill-session`
 
-Tmux is a powerful tool for terminal-based multitasking, especially when managing long-running tasks or working remotely. Let me know if you need help with advanced tmux features!
+Tmux is a powerful tool for terminal-based multitasking, especially when managing long-running tasks or working remotely.
 ![image](https://github.com/user-attachments/assets/ceb2de9a-16c9-4613-9c12-989646f9451e)
