@@ -184,5 +184,3 @@ Key Kubernetes components:
 - **ConfigMaps & Secrets**: Manage configuration and sensitive data.
 
 ---
-
-You can copy and paste this into your Git Wiki. Each section is hyperlinked to the specific topics for easy navigation.
