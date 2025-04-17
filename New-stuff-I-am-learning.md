@@ -5,4 +5,14 @@
 
 Installation :https://xcat.org/download.html 
 
-![image](https://github.com/user-attachments/assets/91ac6c1a-760f-465a-8396-efd00be7e695)
+
+| Term       | Category | Meaning                                      | Use Case                  |
+|------------|----------|----------------------------------------------|---------------------------|
+| AMD        | CPU      | Competes with Intel; EPYC CPUs used in HBv2  | Multicore compute, HPC    |
+| Intel      | CPU      | Xeon CPUs for servers                        | General-purpose compute   |
+| CentOS     | OS       | RHEL-based Linux distro                      | Server OS, HPC clusters   |
+| RDMA       | Network  | Fast memory access between nodes             | HPC, AI                   |
+| InfiniBand | Network  | High-speed, low-latency interconnect         | MPI workloads, HPC        |
+| HPC        | Concept  | Intensive computation workloads              | Simulation, modeling      |
+| MPI        | Protocol | Node-to-node communication standard          | Parallel computing        |
+
