@@ -16,3 +16,6 @@ Installation :https://xcat.org/download.html
 | HPC        | Concept  | Intensive computation workloads              | Simulation, modeling      |
 | MPI        | Protocol | Node-to-node communication standard          | Parallel computing        |
 
+
+
+
